@@ -51,7 +51,7 @@ Building scalable web & mobile applications with **Node.js**, **Vue.js (JS/TS)**
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[ProductPulse](./)** *https://github.com/luisfernandoponceti/product-pulse* | Full-stack Product Roadmap & Backlog Prioritization platform featuring automated **RICE Score** calculation, Kanban Roadmap Board, and a Public Stakeholder Voting Portal. | `Vue 3`, `TypeScript`, `Pinia`, `Node.js`, `Express`, `PostgreSQL`, `Docker` |
+| **[ProductPulse](./)** *https://github.com/luisfernandoponceti/ProductPulse* | Full-stack Product Roadmap & Backlog Prioritization platform featuring automated **RICE Score** calculation, Kanban Roadmap Board, and a Public Stakeholder Voting Portal. | `Vue 3`, `TypeScript`, `Pinia`, `Node.js`, `Express`, `PostgreSQL`, `Docker` |
 | **Enterprise Freight & Logistics Mobile Apps** *(Private / Corporate)* | Two published internal enterprise mobile apps streamlining matching and workflows between freight contractors and drivers. | `Mobile`, `Node.js`, `REST APIs`, `SQL` |
 
 ---
