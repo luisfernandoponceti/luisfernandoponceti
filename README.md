@@ -53,8 +53,7 @@ Building scalable web & mobile applications with **Node.js**, **Vue.js (JS/TS)**
 | :--- | :--- | :--- |
 | **[ProductPulse](./)** *https://github.com/luisfernandoponceti/ProductPulse* | Full-stack Product Roadmap & Backlog Prioritization platform featuring automated **RICE Score** calculation, Kanban Roadmap Board, and a Public Stakeholder Voting Portal. | `Vue 3`, `TypeScript`, `Pinia`, `Node.js`, `Express`, `PostgreSQL`, `Docker` |
 | **Enterprise Freight & Logistics Mobile Apps** *(Private / Corporate)* | Two published internal enterprise mobile apps streamlining matching and workflows between freight contractors and drivers. | `Mobile`, `Node.js`, `REST APIs`, `SQL` |
-| **[Freight Match](./)** *https://github.com/luisfernandoponceti/freight-match* | whitelabel full-stack freight management and driver matching platform designed for shippers and carriers. It supports dynamic load quoting (Haversine road-distance estimation, transit time, and BRL/km reference rates), competitive driver bidding, live dispatch tracking over Socket.io, and runtime tenant branding customization.
-| `typescript`, `vue3`, `nodejs`, `express`, `socketio`, `postgresql`, `whitelabel`, `logistics freight`, `tms`, `rbac`, `jwt`, `docker`, `pinia` |
+| **[Freight Match](./)** *https://github.com/luisfernandoponceti/freight-match* | Whitelabel Full-Stack freight management and driver matching platform designed for shippers and carriers. It supports dynamic load quoting (Haversine road-distance estimation, transit time, and BRL/km reference rates), competitive driver bidding, live dispatch tracking over Socket.io, and runtime tenant branding customization.| `typescript`, `vue3`, `nodejs`, `express`, `socketio`, `postgresql`, `whitelabel`, `logistics freight`, `tms`, `rbac`, `jwt`, `docker`, `pinia` |
 
 ---
 
